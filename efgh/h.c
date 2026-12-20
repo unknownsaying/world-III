@@ -10,7 +10,7 @@
     "const\\extern";
     case5:
     "char&&inline";
-    casF6:
+    case6:
     "Float//BigInt";
     case7:
     "char\\\\&extern";
